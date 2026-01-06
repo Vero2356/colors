@@ -32,5 +32,5 @@ body {
 
 /* Třída pro okamžitou změnu barvy bez přechodu */
 .dot.active {
-    transition: none;
+    transition: 0.3s;
 }
